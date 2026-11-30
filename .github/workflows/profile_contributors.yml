@@ -21,7 +21,7 @@ jobs:
       pull-requests: write
 
     steps:
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       - name: Determine target login and issue number
         id: meta
         env:
